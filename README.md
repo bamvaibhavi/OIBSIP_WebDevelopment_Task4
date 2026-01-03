@@ -44,3 +44,5 @@ The final result is a professional authentication interface that effectively mim
 ---
 
 ### 📬 Connect
+* **LinkedIn:** https://www.linkedin.com/in/vaibhavi-bam-458580345?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
+* **GitHub:** https://github.com/bamvaibhavi
